@@ -39,4 +39,11 @@ with tempfile.TemporaryDirectory(prefix='fm1-kits-') as tmp:
         raise SystemExit(result.returncode)
     print(result.stdout.strip().splitlines()[-1])
 subprocess.run([sys.executable, str(ROOT / "tools/check_sequence_view.py")], check=True)
+with tempfile.TemporaryDirectory(prefix='fm1-popup-') as tmp:
+    binary = str(Path(tmp) / 'control-popup')
+    kit = ROOT / 'kits/control_popup'
+    subprocess.run(shlex.split(os.environ.get('CC', 'cc')) + [
+        '-std=c99', '-Wall', '-Wextra', '-Werror', f'-I{kit}', str(kit / 'control_popup.c'),
+        str(kit / 'tests/control_popup_test.c'), '-o', binary], check=True)
+    print(subprocess.check_output([binary], text=True).strip())
 print(f"PASS: source hashes, local links, {len(manifest['distros'])} distro maps, SHAYPE parity")

@@ -13,6 +13,7 @@ By Elijah Lucian / Lucian Labs, building on the credited firmware authors below.
 | Feature | Included | Guide |
 | --- | --- | --- |
 | Sequence view | Portable C renderer, full-pattern previews and Switch Blade adapter | [Sequence view](kits/sequence_view/README.md) |
+| Control popup | Shows the MIDI control you moved: parameter and value; InfeKt-FM1 adapter | [Control popup](kits/control_popup/README.md) |
 | Bank themes | Reusable bank-to-theme mapping; WaveLoop drum theme | [Themes](kits/bank_themes/README.md) |
 | SHAYPE / Shape Arp | Portable C core and parity fixtures | [Shape](kits/shape/README.md) |
 | Persistent songs | Autosave/resume contract and donor paths | [Songs](kits/persistent_songs/README.md) |
