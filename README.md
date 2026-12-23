@@ -24,13 +24,23 @@ This is a source porting kit, not a universal firmware installer. Switch Blade i
 
 ## Distro maps
 
-- [choralroot — next SHAYPE candidate, built/tested](distros/choralroot.md)
-- [coralflower — SHAYPE fork and native UI](distros/coralflower.md)
-- [switchblade](distros/switchblade.md)
-- [melodee](distros/melodee.md)
+A map lists where each module would go in that firmware's source. Only the first group has been run on an FM-1.
+
+**Installed and run on our FM-1s**
+
+- [switchblade](distros/switchblade.md): the reference, every module. Listening acceptance is outstanding.
+- [choralroot](distros/choralroot.md): SHAYPE only. Installed, reboot, readback and target MIDI verified.
+- [coralflower](distros/coralflower.md): SHAYPE only. Installed and readback verified; physical listening pending.
+
+**Donors: some modules are already in the source, not re-tested for this kit**
+
+- [melodee](distros/melodee.md): persistent songs and the modified drums.
+- [felucca-kit](distros/felucca-kit.md): SHAYPE, the persistent setlist and the modified drums.
+
+**Source paths only: no module ported, built or run**
+
 - [jiant](distros/jiant.md)
 - [sloop-fm1](distros/sloop-fm1.md)
-- [felucca-kit](distros/felucca-kit.md)
 - [felucca-stock](distros/felucca-stock.md)
 - [FM1-MOVE](distros/FM1-MOVE.md)
 - [NoteSorcery](distros/NoteSorcery.md)
@@ -45,7 +55,7 @@ This is a source porting kit, not a universal firmware installer. Switch Blade i
 - [pigeon](distros/pigeon.md)
 - [skiff](distros/skiff.md)
 
-Other source distros: use the [generic integration contract](PORTING.md). No exact map is claimed yet for Prysm, april-os, mc-1, unibox, zp12, fm1-base or fm1_open. Closed vendor firmware requires an available, appropriately licensed source/build path; this kit cannot patch an opaque binary.
+Other source distros: use the [generic integration contract](PORTING.md). No map exists yet for Prysm, april-os, mc-1, unibox, zp12, fm1-base, fm1-loom or fm1_open. Closed vendor firmware requires an available, appropriately licensed source/build path; this kit cannot patch an opaque binary.
 
 ## Controller setup tool
 
